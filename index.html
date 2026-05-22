@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extractor M+</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header id="header">
+      <img src="assets/img/cabecera_extractor.svg" alt="Extractor M+" />
+    </header>
+
+    <main id="content">
+      <div class="container">
+        <div id="dropzone" class="dropzone">
+          <p class="dz-main">Arrastra aquí un archivo <strong>.psd</strong></p>
+          <p class="dz-sub">o haz click para seleccionarlo</p>
+          <input type="file" id="fileInput" accept=".psd" hidden>
+        </div>
+
+        <div id="status" class="status"></div>
+
+        <div id="layersPanel" class="layers-panel hidden">
+          <div class="layers-header">
+            <div class="select-controls">
+              <button id="selectAll" class="btn-link" type="button">Seleccionar todo</button>
+              <button id="selectNone" class="btn-link" type="button">Ninguno</button>
+            </div>
+            <button id="exportBtn" class="btn-primary" type="button">Exportar ZIP</button>
+          </div>
+          <ul id="layersList" class="layers-list"></ul>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/ag-psd@30.1.1/dist/bundle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

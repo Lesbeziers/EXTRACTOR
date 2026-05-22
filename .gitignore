@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Claude Code (config local)
+.claude/
+
+# Material de pruebas (no forma parte de la herramienta)
+MATERIAL/
+
+# Archivos de prueba que no queremos en el repo
+*.psd
+*.psb
+*.ai
+*.zip
+
+# Logs
+*.log
